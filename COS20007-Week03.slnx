@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SwinAdventure/SwinAdventure.csproj" />
+  <Project Path="SwinAdventureTest/SwinAdventureTest.csproj" />
+</Solution>

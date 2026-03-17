@@ -1,0 +1,14 @@
+C:\Users\shaun\COS20007-Week03\SwinAdventure\bin\Debug\net10.0\SwinAdventure.exe
+C:\Users\shaun\COS20007-Week03\SwinAdventure\bin\Debug\net10.0\SwinAdventure.deps.json
+C:\Users\shaun\COS20007-Week03\SwinAdventure\bin\Debug\net10.0\SwinAdventure.runtimeconfig.json
+C:\Users\shaun\COS20007-Week03\SwinAdventure\bin\Debug\net10.0\SwinAdventure.dll
+C:\Users\shaun\COS20007-Week03\SwinAdventure\bin\Debug\net10.0\SwinAdventure.pdb
+C:\Users\shaun\COS20007-Week03\SwinAdventure\obj\Debug\net10.0\SwinAdventure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shaun\COS20007-Week03\SwinAdventure\obj\Debug\net10.0\SwinAdventure.AssemblyInfoInputs.cache
+C:\Users\shaun\COS20007-Week03\SwinAdventure\obj\Debug\net10.0\SwinAdventure.AssemblyInfo.cs
+C:\Users\shaun\COS20007-Week03\SwinAdventure\obj\Debug\net10.0\SwinAdventure.csproj.CoreCompileInputs.cache
+C:\Users\shaun\COS20007-Week03\SwinAdventure\obj\Debug\net10.0\SwinAdventure.dll
+C:\Users\shaun\COS20007-Week03\SwinAdventure\obj\Debug\net10.0\refint\SwinAdventure.dll
+C:\Users\shaun\COS20007-Week03\SwinAdventure\obj\Debug\net10.0\SwinAdventure.pdb
+C:\Users\shaun\COS20007-Week03\SwinAdventure\obj\Debug\net10.0\SwinAdventure.genruntimeconfig.cache
+C:\Users\shaun\COS20007-Week03\SwinAdventure\obj\Debug\net10.0\ref\SwinAdventure.dll
